@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --paper-canvas: #faf7f2;
+  --paper-surface: #ffffff;
+  --paper-warm: #f2ece1;
+  --ink-primary: #231f1d;
+  --ink-muted: #5c544b;
+  --border-subtle: #ddd5c7;
+  --border-control: #7a7065;
+  --border-control-canvas: #857a6e;
+  --accent-terracotta: #a93b2a;
+  --accent-terracotta-hover: #8b2e20;
+  --craft-sage: #335443;
+  --ochre-star: #8a5800;
+  --danger-ink: #9e2a2b;
+}
+
+@layer base {
+  html {
+    background-color: var(--paper-canvas);
+    color: var(--ink-primary);
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--paper-canvas);
+    color: var(--ink-primary);
+    font-family: var(--font-sans), system-ui, sans-serif;
+    line-height: 1.6;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display), Georgia, serif;
+    letter-spacing: -0.015em;
+  }
+
+  .font-mono-code {
+    font-family: var(--font-mono), ui-monospace, monospace;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-terracotta);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
